@@ -17,3 +17,6 @@ Yelp membership is year by year (calendar year) -- you have to renominate in Dec
 
 I think it might be worth investigating
 the percentage of YelpEliteUser / YelpUser in the actual website. There is a possibility that Yelp handpicked YelpElite reviews for the dataset, or investigate how Yelp dataset is curated.
+
+Earliest "Yelping_Since" = 2005 - 01
+latest "Yelping_Since" = 2015 - 01
